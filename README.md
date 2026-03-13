@@ -12,6 +12,7 @@ This is achieved by converting text into **vector embeddings** and comparing the
 
 The example below shows how to retrieve the most relevant document for a given query using sentence embeddings.
 
+
 ---
 
 ## How Semantic Search Works
